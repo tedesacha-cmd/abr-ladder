@@ -1,0 +1,10 @@
+{
+  "original_unchanged": true,
+  "source_sha256": "67a3abdfd142e6c32a1994960077a5669b59a5745adceac41de8de540736dc9f",
+  "source_video_frames": 812,
+  "frames_scored_per_encode": 812,
+  "frame_rate": "25/1",
+  "video_duration_s": 32.48,
+  "completed_encodes": 5,
+  "all_checks_passed": true
+}
