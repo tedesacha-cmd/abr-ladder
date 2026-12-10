@@ -1,0 +1,74 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'source/trailer_1080p.mov':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 537199360
+    compatible_brands: qt  
+    creation_time   : 2008-03-18T12:02:23.000000Z
+    com.apple.quicktime.player.movie.audio.gain: 1.00000000e+00
+    com.apple.quicktime.player.movie.audio.treble: 0
+    com.apple.quicktime.player.movie.audio.bass: 0
+    com.apple.quicktime.player.movie.audio.balance: 0
+    com.apple.quicktime.player.movie.audio.pitchshift: 0
+    com.apple.quicktime.player.movie.audio.mute: 
+    com.apple.quicktime.player.movie.visual.brightness: 0
+    com.apple.quicktime.player.movie.visual.color: 1.00000000e+00
+    com.apple.quicktime.player.movie.visual.tint: 0
+    com.apple.quicktime.player.movie.visual.contrast: 1.00000000e+00
+    com.apple.quicktime.player.version: 7.4.1 (14)
+    com.apple.quicktime.version: 7.4.1 (14) 0x7418000 (Mac OS X, 10.5.2, 9C31)
+  Duration: 00:00:33.00, start: 0.000000, bitrate: 7485 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 7162 kb/s, 25 fps, 25 tbr, 600 tbn (default)
+    Metadata:
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : appl
+      encoder         : H.264
+  Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, 5.1, fltp, 428 kb/s (default)
+    Metadata:
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Sound Media Handler
+      vendor_id       : [0][0][0][0]
+[vost#0:0/libx264 @ 0x138706e80] Discarding stream metadata 'vendor_id' because the stream is being re-encoded. Use '-keep_metadata vendor_id' to keep it.
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+[libx264 @ 0x138707690] using SAR=1/1
+[libx264 @ 0x138707690] using cpu capabilities: ARMv8 NEON DotProd
+[libx264 @ 0x138707690] profile Main, level 4.0, 4:2:0, 8-bit
+Output #0, null, to '/dev/null':
+  Metadata:
+    com.apple.quicktime.player.version: 7.4.1 (14)
+    com.apple.quicktime.player.movie.visual.contrast: 1.00000000e+00
+    com.apple.quicktime.player.movie.visual.tint: 0
+    com.apple.quicktime.version: 7.4.1 (14) 0x7418000 (Mac OS X, 10.5.2, 9C31)
+    com.apple.quicktime.player.movie.audio.gain: 1.00000000e+00
+    com.apple.quicktime.player.movie.audio.treble: 0
+    com.apple.quicktime.player.movie.audio.bass: 0
+    com.apple.quicktime.player.movie.audio.balance: 0
+    com.apple.quicktime.player.movie.audio.pitchshift: 0
+    com.apple.quicktime.player.movie.audio.mute: 
+    com.apple.quicktime.player.movie.visual.brightness: 0
+    com.apple.quicktime.player.movie.visual.color: 1.00000000e+00
+    encoder         : Lavf63.21.101
+  Stream #0:0(eng): Video: h264, yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 6000 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      encoder         : Lavc63.29.101 libx264
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Video Media Handler
+    Side data:
+      CPB properties: bitrate max/min/avg: 12000000/0/6000000 buffer size: 12000000 vbv_delay: N/A
+frame=   45 fps=0.0 q=1.0 size=N/A time=00:00:01.72 bitrate=N/A speed=3.36x elapsed=0:00:00.51    frame=   87 fps= 86 q=10.0 size=N/A time=00:00:03.40 bitrate=N/A speed=3.35x elapsed=0:00:01.01    frame=  121 fps= 80 q=25.0 size=N/A time=00:00:04.76 bitrate=N/A speed=3.13x elapsed=0:00:01.52    frame=  150 fps= 74 q=26.0 size=N/A time=00:00:05.92 bitrate=N/A speed=2.93x elapsed=0:00:02.02    frame=  222 fps= 88 q=23.0 size=N/A time=00:00:08.80 bitrate=N/A speed=3.48x elapsed=0:00:02.52    frame=  306 fps=101 q=19.0 size=N/A time=00:00:12.16 bitrate=N/A speed=4.01x elapsed=0:00:03.03    frame=  370 fps=105 q=19.0 size=N/A time=00:00:14.72 bitrate=N/A speed=4.16x elapsed=0:00:03.53    frame=  441 fps=109 q=17.0 size=N/A time=00:00:17.56 bitrate=N/A speed=4.34x elapsed=0:00:04.04    frame=  485 fps=107 q=18.0 size=N/A time=00:00:19.32 bitrate=N/A speed=4.25x elapsed=0:00:04.54    frame=  523 fps=104 q=21.0 size=N/A time=00:00:20.84 bitrate=N/A speed=4.13x elapsed=0:00:05.05    frame=  585 fps=105 q=23.0 size=N/A time=00:00:23.32 bitrate=N/A speed= 4.2x elapsed=0:00:05.55    frame=  628 fps=104 q=21.0 size=N/A time=00:00:25.04 bitrate=N/A speed=4.13x elapsed=0:00:06.05    frame=  706 fps=108 q=21.0 size=N/A time=00:00:28.16 bitrate=N/A speed=4.29x elapsed=0:00:06.55    frame=  769 fps=109 q=20.0 size=N/A time=00:00:30.68 bitrate=N/A speed=4.34x elapsed=0:00:07.06    [out#0/null @ 0x13870f440] video:22051KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  812 fps=114 q=-1.0 Lsize=N/A time=00:00:32.40 bitrate=N/A speed=4.53x elapsed=0:00:07.15    
+[libx264 @ 0x138707690] frame I:28    Avg QP: 6.50  size:145824
+[libx264 @ 0x138707690] frame P:267   Avg QP:10.58  size: 47929
+[libx264 @ 0x138707690] frame B:517   Avg QP:14.86  size: 11026
+[libx264 @ 0x138707690] consecutive B-frames:  9.7% 14.5%  4.8% 70.9%
+[libx264 @ 0x138707690] mb I  I16..4: 56.5%  0.0% 43.5%
+[libx264 @ 0x138707690] mb P  I16..4: 18.7%  0.0%  0.0%  P16..4: 26.6%  0.0%  0.0%  0.0%  0.0%    skip:54.7%
+[libx264 @ 0x138707690] mb B  I16..4:  3.5%  0.0%  0.0%  B16..8:  8.2%  0.0%  0.0%  direct: 6.8%  skip:81.5%  L0:31.3% L1:36.2% BI:32.5%
+[libx264 @ 0x138707690] final ratefactor: 14.55
+[libx264 @ 0x138707690] coded y,uvDC,uvAC intra: 42.0% 39.2% 17.2% inter: 9.1% 10.7% 3.0%
+[libx264 @ 0x138707690] i16 v,h,dc,p: 56% 20% 13% 12%
+[libx264 @ 0x138707690] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 28% 20% 17%  3%  8%  7%  5%  6%  6%
+[libx264 @ 0x138707690] i8c dc,h,v,p: 61% 19% 16%  5%
+[libx264 @ 0x138707690] Weighted P-Frames: Y:23.6% UV:23.6%
+[libx264 @ 0x138707690] kb/s:5561.65

@@ -1,0 +1,66 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'source/trailer_1080p.mov':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 537199360
+    compatible_brands: qt  
+    creation_time   : 2008-03-18T12:02:23.000000Z
+    com.apple.quicktime.player.movie.audio.gain: 1.00000000e+00
+    com.apple.quicktime.player.movie.audio.treble: 0
+    com.apple.quicktime.player.movie.audio.bass: 0
+    com.apple.quicktime.player.movie.audio.balance: 0
+    com.apple.quicktime.player.movie.audio.pitchshift: 0
+    com.apple.quicktime.player.movie.audio.mute: 
+    com.apple.quicktime.player.movie.visual.brightness: 0
+    com.apple.quicktime.player.movie.visual.color: 1.00000000e+00
+    com.apple.quicktime.player.movie.visual.tint: 0
+    com.apple.quicktime.player.movie.visual.contrast: 1.00000000e+00
+    com.apple.quicktime.player.version: 7.4.1 (14)
+    com.apple.quicktime.version: 7.4.1 (14) 0x7418000 (Mac OS X, 10.5.2, 9C31)
+  Duration: 00:00:33.00, start: 0.000000, bitrate: 7485 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 7162 kb/s, 25 fps, 25 tbr, 600 tbn (default)
+    Metadata:
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : appl
+      encoder         : H.264
+  Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, 5.1, fltp, 428 kb/s (default)
+    Metadata:
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Sound Media Handler
+      vendor_id       : [0][0][0][0]
+[vost#0:0/libsvtav1 @ 0x132e18fb0] Discarding stream metadata 'vendor_id' because the stream is being re-encoded. Use '-keep_metadata vendor_id' to keep it.
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> av1 (libsvtav1))
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v4.2.0
+Svt[info]: SVT [build]  :	Apple LLVM 14.0.0 (clang-1400.0.29.102)	 64 bit
+Svt[info]: LIB Build date: Dec  4 2026 15:43:06
+Svt[info]: -------------------------------------------
+Svt[warn]: The input q value is ignored in vbr mode 43
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: preset 							: Pass 1
+Svt[info]: -------------------------------------------
+Output #0, null, to '/dev/null':
+  Metadata:
+    com.apple.quicktime.player.version: 7.4.1 (14)
+    com.apple.quicktime.player.movie.visual.contrast: 1.00000000e+00
+    com.apple.quicktime.player.movie.visual.tint: 0
+    com.apple.quicktime.version: 7.4.1 (14) 0x7418000 (Mac OS X, 10.5.2, 9C31)
+    com.apple.quicktime.player.movie.audio.gain: 1.00000000e+00
+    com.apple.quicktime.player.movie.audio.treble: 0
+    com.apple.quicktime.player.movie.audio.bass: 0
+    com.apple.quicktime.player.movie.audio.balance: 0
+    com.apple.quicktime.player.movie.audio.pitchshift: 0
+    com.apple.quicktime.player.movie.audio.mute: 
+    com.apple.quicktime.player.movie.visual.brightness: 0
+    com.apple.quicktime.player.movie.visual.color: 1.00000000e+00
+    encoder         : Lavf63.21.101
+  Stream #0:0(eng): Video: av1, yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 2000 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      encoder         : Lavc63.29.101 libsvtav1
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Video Media Handler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/2000000 buffer size: 2000000 vbv_delay: N/A
+frame=   42 fps=0.0 q=45.0 size=N/A time=00:00:01.64 bitrate=N/A speed=3.26x elapsed=0:00:00.50    frame=   82 fps= 81 q=45.0 size=N/A time=00:00:03.24 bitrate=N/A speed=3.22x elapsed=0:00:01.00    frame=  110 fps= 73 q=45.0 size=N/A time=00:00:04.36 bitrate=N/A speed=2.89x elapsed=0:00:01.51    frame=  156 fps= 77 q=45.0 size=N/A time=00:00:06.20 bitrate=N/A speed=3.08x elapsed=0:00:02.01    frame=  225 fps= 89 q=36.0 size=N/A time=00:00:08.96 bitrate=N/A speed=3.56x elapsed=0:00:02.51    frame=  292 fps= 97 q=45.0 size=N/A time=00:00:11.64 bitrate=N/A speed=3.86x elapsed=0:00:03.01    frame=  346 fps= 98 q=45.0 size=N/A time=00:00:13.80 bitrate=N/A speed=3.92x elapsed=0:00:03.52    frame=  414 fps=103 q=45.0 size=N/A time=00:00:16.52 bitrate=N/A speed= 4.1x elapsed=0:00:04.03    frame=  458 fps=101 q=45.0 size=N/A time=00:00:18.28 bitrate=N/A speed=4.03x elapsed=0:00:04.53    frame=  495 fps= 98 q=41.0 size=N/A time=00:00:19.76 bitrate=N/A speed=3.92x elapsed=0:00:05.04    frame=  543 fps= 98 q=43.0 size=N/A time=00:00:21.68 bitrate=N/A speed=3.91x elapsed=0:00:05.54    frame=  606 fps=100 q=45.0 size=N/A time=00:00:24.20 bitrate=N/A speed=   4x elapsed=0:00:06.05    frame=  674 fps=103 q=45.0 size=N/A time=00:00:26.92 bitrate=N/A speed= 4.1x elapsed=0:00:06.55    [out#0/null @ 0x132e18420] video:2374KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  812 fps=115 q=45.0 Lsize=N/A time=00:00:32.44 bitrate=N/A speed=4.59x elapsed=0:00:07.06    

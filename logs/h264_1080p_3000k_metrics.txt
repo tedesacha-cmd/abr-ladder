@@ -1,0 +1,54 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'encodes/h264_1080p_3000k.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.21.101
+  Duration: 00:00:32.48, start: 0.000000, bitrate: 3003 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 3001 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
+    Metadata:
+      handler_name    : Apple Video Media Handler
+      encoder         : Lavc63.29.101 libx264
+Input #1, mov,mp4,m4a,3gp,3g2,mj2, from 'source/trailer_1080p.mov':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 537199360
+    compatible_brands: qt  
+    creation_time   : 2008-03-18T12:02:23.000000Z
+    com.apple.quicktime.player.movie.audio.gain: 1.00000000e+00
+    com.apple.quicktime.player.movie.audio.treble: 0
+    com.apple.quicktime.player.movie.audio.bass: 0
+    com.apple.quicktime.player.movie.audio.balance: 0
+    com.apple.quicktime.player.movie.audio.pitchshift: 0
+    com.apple.quicktime.player.movie.audio.mute: 
+    com.apple.quicktime.player.movie.visual.brightness: 0
+    com.apple.quicktime.player.movie.visual.color: 1.00000000e+00
+    com.apple.quicktime.player.movie.visual.tint: 0
+    com.apple.quicktime.player.movie.visual.contrast: 1.00000000e+00
+    com.apple.quicktime.player.version: 7.4.1 (14)
+    com.apple.quicktime.version: 7.4.1 (14) 0x7418000 (Mac OS X, 10.5.2, 9C31)
+  Duration: 00:00:33.00, start: 0.000000, bitrate: 7485 kb/s
+  Stream #1:0[0x1](eng): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 7162 kb/s, 25 fps, 25 tbr, 600 tbn (default)
+    Metadata:
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : appl
+      encoder         : H.264
+  Stream #1:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, 5.1, fltp, 428 kb/s (default)
+    Metadata:
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Sound Media Handler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 (h264) -> scale:default
+  Stream #1:0 (h264) -> setsar:default
+  libvmaf:default -> Stream #0:0 (wrapped_avframe)
+Output #0, null, to '/dev/null':
+  Metadata:
+    encoder         : Lavf63.21.101
+  Stream #0:0: Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 25 fps, 25 tbn
+    Metadata:
+      encoder         : Lavc63.29.101 wrapped_avframe
+frame=   29 fps=0.0 q=-0.0 size=N/A time=00:00:01.16 bitrate=N/A speed= 2.3x elapsed=0:00:00.50    frame=   50 fps= 49 q=-0.0 size=N/A time=00:00:02.00 bitrate=N/A speed=1.98x elapsed=0:00:01.01    frame=   70 fps= 46 q=-0.0 size=N/A time=00:00:02.80 bitrate=N/A speed=1.85x elapsed=0:00:01.51    frame=   92 fps= 46 q=-0.0 size=N/A time=00:00:03.68 bitrate=N/A speed=1.82x elapsed=0:00:02.01    frame=  108 fps= 43 q=-0.0 size=N/A time=00:00:04.32 bitrate=N/A speed=1.71x elapsed=0:00:02.52    frame=  126 fps= 42 q=-0.0 size=N/A time=00:00:05.04 bitrate=N/A speed=1.66x elapsed=0:00:03.02    frame=  141 fps= 40 q=-0.0 size=N/A time=00:00:05.64 bitrate=N/A speed= 1.6x elapsed=0:00:03.53    frame=  153 fps= 38 q=-0.0 size=N/A time=00:00:06.12 bitrate=N/A speed= 1.5x elapsed=0:00:04.07    frame=  160 fps= 35 q=-0.0 size=N/A time=00:00:06.40 bitrate=N/A speed= 1.4x elapsed=0:00:04.57    frame=  176 fps= 35 q=-0.0 size=N/A time=00:00:07.04 bitrate=N/A speed=1.39x elapsed=0:00:05.08    frame=  187 fps= 33 q=-0.0 size=N/A time=00:00:07.48 bitrate=N/A speed=1.34x elapsed=0:00:05.58    frame=  212 fps= 35 q=-0.0 size=N/A time=00:00:08.48 bitrate=N/A speed=1.39x elapsed=0:00:06.09    frame=  232 fps= 35 q=-0.0 size=N/A time=00:00:09.28 bitrate=N/A speed=1.41x elapsed=0:00:06.59    frame=  243 fps= 34 q=-0.0 size=N/A time=00:00:09.72 bitrate=N/A speed=1.37x elapsed=0:00:07.10    frame=  260 fps= 34 q=-0.0 size=N/A time=00:00:10.40 bitrate=N/A speed=1.37x elapsed=0:00:07.60    frame=  278 fps= 34 q=-0.0 size=N/A time=00:00:11.12 bitrate=N/A speed=1.37x elapsed=0:00:08.10    frame=  297 fps= 34 q=-0.0 size=N/A time=00:00:11.88 bitrate=N/A speed=1.38x elapsed=0:00:08.61    frame=  309 fps= 34 q=-0.0 size=N/A time=00:00:12.36 bitrate=N/A speed=1.36x elapsed=0:00:09.11    frame=  323 fps= 34 q=-0.0 size=N/A time=00:00:12.92 bitrate=N/A speed=1.34x elapsed=0:00:09.62    frame=  338 fps= 33 q=-0.0 size=N/A time=00:00:13.52 bitrate=N/A speed=1.33x elapsed=0:00:10.13    frame=  354 fps= 33 q=-0.0 size=N/A time=00:00:14.16 bitrate=N/A speed=1.33x elapsed=0:00:10.67    frame=  374 fps= 33 q=-0.0 size=N/A time=00:00:14.96 bitrate=N/A speed=1.34x elapsed=0:00:11.17    frame=  394 fps= 34 q=-0.0 size=N/A time=00:00:15.76 bitrate=N/A speed=1.35x elapsed=0:00:11.68    frame=  414 fps= 34 q=-0.0 size=N/A time=00:00:16.56 bitrate=N/A speed=1.36x elapsed=0:00:12.18    frame=  437 fps= 34 q=-0.0 size=N/A time=00:00:17.48 bitrate=N/A speed=1.38x elapsed=0:00:12.68    frame=  463 fps= 35 q=-0.0 size=N/A time=00:00:18.52 bitrate=N/A speed= 1.4x elapsed=0:00:13.19    frame=  486 fps= 35 q=-0.0 size=N/A time=00:00:19.44 bitrate=N/A speed=1.42x elapsed=0:00:13.69    frame=  507 fps= 36 q=-0.0 size=N/A time=00:00:20.28 bitrate=N/A speed=1.43x elapsed=0:00:14.19    frame=  524 fps= 36 q=-0.0 size=N/A time=00:00:20.96 bitrate=N/A speed=1.43x elapsed=0:00:14.70    frame=  543 fps= 36 q=-0.0 size=N/A time=00:00:21.72 bitrate=N/A speed=1.43x elapsed=0:00:15.20    frame=  563 fps= 36 q=-0.0 size=N/A time=00:00:22.52 bitrate=N/A speed=1.43x elapsed=0:00:15.71    frame=  581 fps= 36 q=-0.0 size=N/A time=00:00:23.24 bitrate=N/A speed=1.43x elapsed=0:00:16.21    frame=  604 fps= 36 q=-0.0 size=N/A time=00:00:24.16 bitrate=N/A speed=1.44x elapsed=0:00:16.72    frame=  628 fps= 36 q=-0.0 size=N/A time=00:00:25.12 bitrate=N/A speed=1.46x elapsed=0:00:17.22    frame=  648 fps= 37 q=-0.0 size=N/A time=00:00:25.92 bitrate=N/A speed=1.46x elapsed=0:00:17.73    frame=  666 fps= 37 q=-0.0 size=N/A time=00:00:26.64 bitrate=N/A speed=1.46x elapsed=0:00:18.23    frame=  689 fps= 37 q=-0.0 size=N/A time=00:00:27.56 bitrate=N/A speed=1.47x elapsed=0:00:18.74    frame=  712 fps= 37 q=-0.0 size=N/A time=00:00:28.48 bitrate=N/A speed=1.48x elapsed=0:00:19.24    frame=  735 fps= 37 q=-0.0 size=N/A time=00:00:29.40 bitrate=N/A speed=1.49x elapsed=0:00:19.75    frame=  753 fps= 37 q=-0.0 size=N/A time=00:00:30.12 bitrate=N/A speed=1.49x elapsed=0:00:20.25    frame=  777 fps= 37 q=-0.0 size=N/A time=00:00:31.08 bitrate=N/A speed= 1.5x elapsed=0:00:20.76    frame=  800 fps= 38 q=-0.0 size=N/A time=00:00:32.00 bitrate=N/A speed= 1.5x elapsed=0:00:21.26    [Parsed_libvmaf_9 @ 0x12e1073e0] VMAF score: 96.152608
+[out#0/null @ 0x12c607e80] video:336KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  812 fps= 37 q=-0.0 Lsize=N/A time=00:00:32.48 bitrate=N/A speed= 1.5x elapsed=0:00:21.67    

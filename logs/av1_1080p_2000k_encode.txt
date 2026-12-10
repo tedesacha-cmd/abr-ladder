@@ -1,0 +1,79 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'source/trailer_1080p.mov':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 537199360
+    compatible_brands: qt  
+    creation_time   : 2008-03-18T12:02:23.000000Z
+    com.apple.quicktime.player.movie.audio.gain: 1.00000000e+00
+    com.apple.quicktime.player.movie.audio.treble: 0
+    com.apple.quicktime.player.movie.audio.bass: 0
+    com.apple.quicktime.player.movie.audio.balance: 0
+    com.apple.quicktime.player.movie.audio.pitchshift: 0
+    com.apple.quicktime.player.movie.audio.mute: 
+    com.apple.quicktime.player.movie.visual.brightness: 0
+    com.apple.quicktime.player.movie.visual.color: 1.00000000e+00
+    com.apple.quicktime.player.movie.visual.tint: 0
+    com.apple.quicktime.player.movie.visual.contrast: 1.00000000e+00
+    com.apple.quicktime.player.version: 7.4.1 (14)
+    com.apple.quicktime.version: 7.4.1 (14) 0x7418000 (Mac OS X, 10.5.2, 9C31)
+  Duration: 00:00:33.00, start: 0.000000, bitrate: 7485 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 7162 kb/s, 25 fps, 25 tbr, 600 tbn (default)
+    Metadata:
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : appl
+      encoder         : H.264
+  Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, 5.1, fltp, 428 kb/s (default)
+    Metadata:
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Sound Media Handler
+      vendor_id       : [0][0][0][0]
+[vost#0:0/libsvtav1 @ 0x14400ab80] Discarding stream metadata 'vendor_id' because the stream is being re-encoded. Use '-keep_metadata vendor_id' to keep it.
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> av1 (libsvtav1))
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v4.2.0
+Svt[info]: SVT [build]  :	Apple LLVM 14.0.0 (clang-1400.0.29.102)	 64 bit
+Svt[info]: LIB Build date: Dec  4 2026 15:43:06
+Svt[info]: -------------------------------------------
+Svt[warn]: For CRF or 2PASS RC mode, the maximum needed Lookahead distance is 42. Force the look_ahead_distance to be 42
+Svt[info]: Level of Parallelism: 4
+Svt[info]: Number of PPCS 59
+Svt[info]: [asm level on system : up to neon_dotprod]
+Svt[info]: [asm level selected : up to neon_dotprod]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 1920 / 1080 / 25 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 6 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 50 / 16 / key frame
+Svt[info]: SVT [config]: BRC mode / target bitrate (kbps)				: VBR / 2000 
+Svt[info]: SVT [config]: AQ mode / Variance Boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 				: 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength 					: 0
+Svt[info]: -------------------------------------------
+Output #0, mp4, to 'encodes/av1_1080p_2000k.partial.mp4':
+  Metadata:
+    com.apple.quicktime.player.version: 7.4.1 (14)
+    com.apple.quicktime.player.movie.visual.contrast: 1.00000000e+00
+    com.apple.quicktime.player.movie.visual.tint: 0
+    com.apple.quicktime.version: 7.4.1 (14) 0x7418000 (Mac OS X, 10.5.2, 9C31)
+    com.apple.quicktime.player.movie.audio.gain: 1.00000000e+00
+    com.apple.quicktime.player.movie.audio.treble: 0
+    com.apple.quicktime.player.movie.audio.bass: 0
+    com.apple.quicktime.player.movie.audio.balance: 0
+    com.apple.quicktime.player.movie.audio.pitchshift: 0
+    com.apple.quicktime.player.movie.audio.mute: 
+    com.apple.quicktime.player.movie.visual.brightness: 0
+    com.apple.quicktime.player.movie.visual.color: 1.00000000e+00
+    encoder         : Lavf63.21.101
+  Stream #0:0(eng): Video: av1 (av01 / 0x31307661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 2000 kb/s, 25 fps, 12800 tbn (default)
+    Metadata:
+      encoder         : Lavc63.29.101 libsvtav1
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Video Media Handler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/2000000 buffer size: 2000000 vbv_delay: N/A
+frame=    8 fps=0.0 q=26.0 size=       0KiB time=00:00:00.28 bitrate=   1.4kbits/s speed=0.553x elapsed=0:00:00.50    frame=   25 fps= 25 q=17.0 size=       0KiB time=00:00:00.96 bitrate=   0.4kbits/s speed=0.953x elapsed=0:00:01.00    frame=   41 fps= 27 q=16.0 size=       0KiB time=00:00:01.60 bitrate=   0.2kbits/s speed=1.06x elapsed=0:00:01.51    frame=   56 fps= 28 q=26.0 size=       0KiB time=00:00:02.20 bitrate=   0.2kbits/s speed=1.09x elapsed=0:00:02.01    frame=   75 fps= 30 q=16.0 size=       0KiB time=00:00:02.96 bitrate=   0.1kbits/s speed=1.17x elapsed=0:00:02.52    frame=   85 fps= 28 q=20.0 size=     256KiB time=00:00:03.36 bitrate= 624.3kbits/s speed=1.11x elapsed=0:00:03.02    frame=   91 fps= 26 q=12.0 size=     256KiB time=00:00:03.60 bitrate= 582.6kbits/s speed=1.02x elapsed=0:00:03.53    frame=   91 fps= 23 q=12.0 size=     256KiB time=00:00:03.60 bitrate= 582.6kbits/s speed=0.892x elapsed=0:00:04.03    frame=   91 fps= 20 q=12.0 size=     256KiB time=00:00:03.60 bitrate= 582.6kbits/s speed=0.793x elapsed=0:00:04.54    frame=   91 fps= 18 q=12.0 size=     256KiB time=00:00:03.60 bitrate= 582.6kbits/s speed=0.713x elapsed=0:00:05.04    frame=   91 fps= 16 q=12.0 size=     256KiB time=00:00:03.60 bitrate= 582.6kbits/s speed=0.648x elapsed=0:00:05.55    frame=   92 fps= 15 q=25.0 size=     256KiB time=00:00:03.64 bitrate= 576.2kbits/s speed= 0.6x elapsed=0:00:06.06    frame=   95 fps= 14 q=13.0 size=     256KiB time=00:00:03.76 bitrate= 557.9kbits/s speed=0.573x elapsed=0:00:06.56    frame=  109 fps= 15 q=13.0 size=    1280KiB time=00:00:04.32 bitrate=2427.3kbits/s speed=0.611x elapsed=0:00:07.07    frame=  125 fps= 16 q=25.0 size=    1792KiB time=00:00:04.96 bitrate=2959.8kbits/s speed=0.655x elapsed=0:00:07.57    frame=  141 fps= 17 q=30.0 size=    1792KiB time=00:00:05.60 bitrate=2621.5kbits/s speed=0.693x elapsed=0:00:08.07    frame=  145 fps= 17 q=34.0 size=    1792KiB time=00:00:05.76 bitrate=2548.7kbits/s speed=0.671x elapsed=0:00:08.57    frame=  159 fps= 17 q=31.0 size=    2304KiB time=00:00:06.32 bitrate=2986.5kbits/s speed=0.695x elapsed=0:00:09.08    frame=  176 fps= 18 q=26.0 size=    2304KiB time=00:00:07.00 bitrate=2696.4kbits/s speed=0.73x elapsed=0:00:09.59    frame=  192 fps= 19 q=23.0 size=    2304KiB time=00:00:07.64 bitrate=2470.5kbits/s speed=0.757x elapsed=0:00:10.09    frame=  207 fps= 20 q=17.0 size=    2560KiB time=00:00:08.24 bitrate=2545.1kbits/s speed=0.777x elapsed=0:00:10.60    frame=  234 fps= 21 q=23.0 size=    2816KiB time=00:00:09.32 bitrate=2475.2kbits/s speed=0.839x elapsed=0:00:11.10    frame=  239 fps= 21 q=17.0 size=    2816KiB time=00:00:09.52 bitrate=2423.2kbits/s speed=0.82x elapsed=0:00:11.60    frame=  239 fps= 20 q=17.0 size=    2816KiB time=00:00:09.52 bitrate=2423.2kbits/s speed=0.786x elapsed=0:00:12.11    frame=  239 fps= 19 q=17.0 size=    2816KiB time=00:00:09.52 bitrate=2423.2kbits/s speed=0.754x elapsed=0:00:12.61    frame=  239 fps= 18 q=17.0 size=    2816KiB time=00:00:09.52 bitrate=2423.2kbits/s speed=0.725x elapsed=0:00:13.12    frame=  239 fps= 18 q=17.0 size=    2816KiB time=00:00:09.52 bitrate=2423.2kbits/s speed=0.699x elapsed=0:00:13.62    frame=  256 fps= 18 q=23.0 size=    3328KiB time=00:00:10.20 bitrate=2672.9kbits/s speed=0.722x elapsed=0:00:14.13    frame=  282 fps= 19 q=23.0 size=    3328KiB time=00:00:11.24 bitrate=2425.6kbits/s speed=0.768x elapsed=0:00:14.64    frame=  294 fps= 19 q=23.0 size=    3328KiB time=00:00:11.72 bitrate=2326.2kbits/s speed=0.774x elapsed=0:00:15.14    frame=  310 fps= 20 q=23.0 size=    3328KiB time=00:00:12.36 bitrate=2205.8kbits/s speed=0.79x elapsed=0:00:15.64    frame=  326 fps= 20 q=30.0 size=    3584KiB time=00:00:13.00 bitrate=2258.5kbits/s speed=0.805x elapsed=0:00:16.15    frame=  332 fps= 20 q=20.0 size=    3584KiB time=00:00:13.24 bitrate=2217.6kbits/s speed=0.795x elapsed=0:00:16.65    frame=  339 fps= 20 q=23.0 size=    3840KiB time=00:00:13.52 bitrate=2326.8kbits/s speed=0.788x elapsed=0:00:17.15    frame=  339 fps= 19 q=23.0 size=    3840KiB time=00:00:13.52 bitrate=2326.8kbits/s speed=0.765x elapsed=0:00:17.66    frame=  339 fps= 19 q=23.0 size=    3840KiB time=00:00:13.52 bitrate=2326.8kbits/s speed=0.744x elapsed=0:00:18.16    frame=  339 fps= 18 q=23.0 size=    3840KiB time=00:00:13.52 bitrate=2326.8kbits/s speed=0.724x elapsed=0:00:18.67    frame=  339 fps= 18 q=23.0 size=    3840KiB time=00:00:13.52 bitrate=2326.8kbits/s speed=0.705x elapsed=0:00:19.17    frame=  339 fps= 17 q=23.0 size=    3840KiB time=00:00:13.52 bitrate=2326.8kbits/s speed=0.687x elapsed=0:00:19.67    frame=  339 fps= 17 q=23.0 size=    3840KiB time=00:00:13.52 bitrate=2326.8kbits/s speed=0.67x elapsed=0:00:20.18    frame=  344 fps= 17 q=28.0 size=    3840KiB time=00:00:13.72 bitrate=2292.8kbits/s speed=0.663x elapsed=0:00:20.68    frame=  359 fps= 17 q=18.0 size=    4352KiB time=00:00:14.32 bitrate=2489.7kbits/s speed=0.676x elapsed=0:00:21.19    frame=  378 fps= 17 q=29.0 size=    4608KiB time=00:00:15.08 bitrate=2503.3kbits/s speed=0.695x elapsed=0:00:21.69    frame=  396 fps= 18 q=29.0 size=    4608KiB time=00:00:15.80 bitrate=2389.2kbits/s speed=0.712x elapsed=0:00:22.20    frame=  422 fps= 19 q=26.0 size=    4864KiB time=00:00:16.84 bitrate=2366.2kbits/s speed=0.742x elapsed=0:00:22.70    frame=  442 fps= 19 q=27.0 size=    4864KiB time=00:00:17.64 bitrate=2258.9kbits/s speed=0.76x elapsed=0:00:23.21    frame=  464 fps= 20 q=25.0 size=    4864KiB time=00:00:18.52 bitrate=2151.5kbits/s speed=0.781x elapsed=0:00:23.71    frame=  474 fps= 20 q=23.0 size=    4864KiB time=00:00:18.92 bitrate=2106.0kbits/s speed=0.781x elapsed=0:00:24.22    frame=  488 fps= 20 q=25.0 size=    4864KiB time=00:00:19.48 bitrate=2045.5kbits/s speed=0.788x elapsed=0:00:24.72    frame=  496 fps= 20 q=24.0 size=    4864KiB time=00:00:19.80 bitrate=2012.4kbits/s speed=0.785x elapsed=0:00:25.22    frame=  510 fps= 20 q=21.0 size=    5376KiB time=00:00:20.36 bitrate=2163.1kbits/s speed=0.791x elapsed=0:00:25.73    frame=  521 fps= 20 q=19.0 size=    5632KiB time=00:00:20.80 bitrate=2218.2kbits/s speed=0.793x elapsed=0:00:26.23    frame=  537 fps= 20 q=16.0 size=    5632KiB time=00:00:21.44 bitrate=2151.9kbits/s speed=0.802x elapsed=0:00:26.74    frame=  551 fps= 20 q=14.0 size=    5632KiB time=00:00:22.00 bitrate=2097.2kbits/s speed=0.807x elapsed=0:00:27.24    frame=  570 fps= 21 q=24.0 size=    6400KiB time=00:00:22.76 bitrate=2303.6kbits/s speed=0.82x elapsed=0:00:27.75    frame=  590 fps= 21 q=31.0 size=    6400KiB time=00:00:23.56 bitrate=2225.3kbits/s speed=0.834x elapsed=0:00:28.26    frame=  607 fps= 21 q=27.0 size=    6400KiB time=00:00:24.24 bitrate=2162.9kbits/s speed=0.843x elapsed=0:00:28.76    frame=  622 fps= 21 q=26.0 size=    6400KiB time=00:00:24.84 bitrate=2110.7kbits/s speed=0.849x elapsed=0:00:29.26    frame=  633 fps= 21 q=9.0 size=    6656KiB time=00:00:25.28 bitrate=2156.9kbits/s speed=0.849x elapsed=0:00:29.76    frame=  643 fps= 21 q=24.0 size=    6912KiB time=00:00:25.68 bitrate=2205.0kbits/s speed=0.848x elapsed=0:00:30.27    frame=  658 fps= 21 q=23.0 size=    6912KiB time=00:00:26.28 bitrate=2154.6kbits/s speed=0.854x elapsed=0:00:30.77    frame=  677 fps= 22 q=22.0 size=    7168KiB time=00:00:27.04 bitrate=2171.6kbits/s speed=0.864x elapsed=0:00:31.28    frame=  697 fps= 22 q=23.0 size=    7168KiB time=00:00:27.84 bitrate=2109.2kbits/s speed=0.876x elapsed=0:00:31.78    frame=  721 fps= 22 q=16.0 size=    7168KiB time=00:00:28.80 bitrate=2038.9kbits/s speed=0.892x elapsed=0:00:32.28    frame=  751 fps= 23 q=9.0 size=    7424KiB time=00:00:30.00 bitrate=2027.3kbits/s speed=0.915x elapsed=0:00:32.79    frame=  779 fps= 23 q=17.0 size=    7680KiB time=00:00:31.12 bitrate=2021.7kbits/s speed=0.935x elapsed=0:00:33.29    [mp4 @ 0x14400a240] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0x144009b80] video:7892KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.043506%
+frame=  812 fps= 24 q=24.0 Lsize=    7896KiB time=00:00:32.44 bitrate=1993.9kbits/s speed=0.966x elapsed=0:00:33.59    

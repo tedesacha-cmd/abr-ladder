@@ -1,0 +1,80 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'source/trailer_1080p.mov':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 537199360
+    compatible_brands: qt  
+    creation_time   : 2008-03-18T12:02:23.000000Z
+    com.apple.quicktime.player.movie.audio.gain: 1.00000000e+00
+    com.apple.quicktime.player.movie.audio.treble: 0
+    com.apple.quicktime.player.movie.audio.bass: 0
+    com.apple.quicktime.player.movie.audio.balance: 0
+    com.apple.quicktime.player.movie.audio.pitchshift: 0
+    com.apple.quicktime.player.movie.audio.mute: 
+    com.apple.quicktime.player.movie.visual.brightness: 0
+    com.apple.quicktime.player.movie.visual.color: 1.00000000e+00
+    com.apple.quicktime.player.movie.visual.tint: 0
+    com.apple.quicktime.player.movie.visual.contrast: 1.00000000e+00
+    com.apple.quicktime.player.version: 7.4.1 (14)
+    com.apple.quicktime.version: 7.4.1 (14) 0x7418000 (Mac OS X, 10.5.2, 9C31)
+  Duration: 00:00:33.00, start: 0.000000, bitrate: 7485 kb/s
+  Stream #0:0[0x1](eng): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 7162 kb/s, 25 fps, 25 tbr, 600 tbn (default)
+    Metadata:
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Video Media Handler
+      vendor_id       : appl
+      encoder         : H.264
+  Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, 5.1, fltp, 428 kb/s (default)
+    Metadata:
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Sound Media Handler
+      vendor_id       : [0][0][0][0]
+[vost#0:0/libx264 @ 0x1416090e0] Discarding stream metadata 'vendor_id' because the stream is being re-encoded. Use '-keep_metadata vendor_id' to keep it.
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+[libx264 @ 0x1416099c0] using SAR=1/1
+[libx264 @ 0x1416099c0] using cpu capabilities: ARMv8 NEON DotProd
+[libx264 @ 0x1416099c0] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0x1416099c0] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=4 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=50 keyint_min=5 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=2pass mbtree=1 bitrate=6000 ratetol=1.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 cplxblur=20.0 qblur=0.5 vbv_maxrate=12000 vbv_bufsize=12000 nal_hrd=none filler=0 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'encodes/h264_1080p_6000k.partial.mp4':
+  Metadata:
+    com.apple.quicktime.player.version: 7.4.1 (14)
+    com.apple.quicktime.player.movie.visual.contrast: 1.00000000e+00
+    com.apple.quicktime.player.movie.visual.tint: 0
+    com.apple.quicktime.version: 7.4.1 (14) 0x7418000 (Mac OS X, 10.5.2, 9C31)
+    com.apple.quicktime.player.movie.audio.gain: 1.00000000e+00
+    com.apple.quicktime.player.movie.audio.treble: 0
+    com.apple.quicktime.player.movie.audio.bass: 0
+    com.apple.quicktime.player.movie.audio.balance: 0
+    com.apple.quicktime.player.movie.audio.pitchshift: 0
+    com.apple.quicktime.player.movie.audio.mute: 
+    com.apple.quicktime.player.movie.visual.brightness: 0
+    com.apple.quicktime.player.movie.visual.color: 1.00000000e+00
+    encoder         : Lavf63.21.101
+  Stream #0:0(eng): Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 6000 kb/s, 25 fps, 12800 tbn (default)
+    Metadata:
+      encoder         : Lavc63.29.101 libx264
+      creation_time   : 2008-03-18T12:02:23.000000Z
+      handler_name    : Apple Video Media Handler
+    Side data:
+      CPB properties: bitrate max/min/avg: 12000000/0/6000000 buffer size: 12000000 vbv_delay: N/A
+frame=   65 fps=0.0 q=23.0 size=     256KiB time=00:00:02.52 bitrate= 832.4kbits/s speed=4.99x elapsed=0:00:00.50    frame=   94 fps= 93 q=24.0 size=     512KiB time=00:00:03.68 bitrate=1139.9kbits/s speed=3.64x elapsed=0:00:01.01    frame=  105 fps= 69 q=24.0 size=    1536KiB time=00:00:04.12 bitrate=3054.2kbits/s speed=2.72x elapsed=0:00:01.51    frame=  117 fps= 58 q=24.0 size=    2560KiB time=00:00:04.60 bitrate=4559.1kbits/s speed=2.28x elapsed=0:00:02.02    frame=  128 fps= 51 q=25.0 size=    3328KiB time=00:00:05.04 bitrate=5409.4kbits/s speed=   2x elapsed=0:00:02.52    frame=  140 fps= 46 q=25.0 size=    3840KiB time=00:00:05.52 bitrate=5698.9kbits/s speed=1.82x elapsed=0:00:03.02    frame=  157 fps= 44 q=23.0 size=    4864KiB time=00:00:06.20 bitrate=6426.8kbits/s speed=1.75x elapsed=0:00:03.53    frame=  166 fps= 41 q=22.0 size=    5376KiB time=00:00:06.56 bitrate=6713.5kbits/s speed=1.62x elapsed=0:00:04.03    frame=  177 fps= 39 q=19.0 size=    6144KiB time=00:00:07.00 bitrate=7190.3kbits/s speed=1.54x elapsed=0:00:04.54    frame=  234 fps= 46 q=19.0 size=    6656KiB time=00:00:09.28 bitrate=5875.7kbits/s speed=1.84x elapsed=0:00:05.04    frame=  277 fps= 50 q=19.0 size=    7168KiB time=00:00:11.00 bitrate=5338.2kbits/s speed=1.98x elapsed=0:00:05.55    frame=  334 fps= 55 q=18.0 size=    8192KiB time=00:00:13.28 bitrate=5053.4kbits/s speed=2.19x elapsed=0:00:06.05    frame=  371 fps= 57 q=18.0 size=    9728KiB time=00:00:14.76 bitrate=5399.2kbits/s speed=2.25x elapsed=0:00:06.56    frame=  401 fps= 57 q=18.0 size=   10496KiB time=00:00:15.96 bitrate=5387.4kbits/s speed=2.26x elapsed=0:00:07.06    frame=  463 fps= 61 q=16.0 size=   11008KiB time=00:00:18.44 bitrate=4890.3kbits/s speed=2.44x elapsed=0:00:07.57    frame=  482 fps= 60 q=18.0 size=   11520KiB time=00:00:19.20 bitrate=4915.2kbits/s speed=2.38x elapsed=0:00:08.07    frame=  494 fps= 58 q=18.0 size=   12032KiB time=00:00:19.68 bitrate=5008.5kbits/s speed=2.29x elapsed=0:00:08.58    frame=  509 fps= 56 q=18.0 size=   13312KiB time=00:00:20.28 bitrate=5377.3kbits/s speed=2.23x elapsed=0:00:09.08    frame=  521 fps= 54 q=18.0 size=   13824KiB time=00:00:20.76 bitrate=5455.0kbits/s speed=2.16x elapsed=0:00:09.59    frame=  539 fps= 53 q=18.0 size=   14848KiB time=00:00:21.48 bitrate=5662.7kbits/s speed=2.13x elapsed=0:00:10.09    frame=  550 fps= 52 q=19.0 size=   15360KiB time=00:00:21.92 bitrate=5740.4kbits/s speed=2.07x elapsed=0:00:10.60    frame=  561 fps= 51 q=19.0 size=   16640KiB time=00:00:22.36 bitrate=6096.4kbits/s speed=2.01x elapsed=0:00:11.10    frame=  580 fps= 50 q=17.0 size=   17664KiB time=00:00:23.12 bitrate=6258.8kbits/s speed=1.99x elapsed=0:00:11.61    frame=  628 fps= 52 q=17.0 size=   18432KiB time=00:00:25.04 bitrate=6030.2kbits/s speed=2.07x elapsed=0:00:12.11    frame=  640 fps= 51 q=17.0 size=   19456KiB time=00:00:25.52 bitrate=6245.5kbits/s speed=2.02x elapsed=0:00:12.62    frame=  661 fps= 50 q=17.0 size=   20480KiB time=00:00:26.36 bitrate=6364.7kbits/s speed=2.01x elapsed=0:00:13.12    frame=  689 fps= 51 q=17.0 size=   20992KiB time=00:00:27.48 bitrate=6257.9kbits/s speed=2.02x elapsed=0:00:13.63    frame=  731 fps= 52 q=17.0 size=   21760KiB time=00:00:29.16 bitrate=6113.1kbits/s speed=2.06x elapsed=0:00:14.14    frame=  755 fps= 52 q=16.0 size=   22528KiB time=00:00:30.12 bitrate=6127.2kbits/s speed=2.06x elapsed=0:00:14.64    [mp4 @ 0x1416086e0] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0x14160d890] video:23269KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.044776%
+frame=  812 fps= 54 q=-1.0 Lsize=   23279KiB time=00:00:32.40 bitrate=5885.9kbits/s speed=2.14x elapsed=0:00:15.13    
+[libx264 @ 0x1416099c0] frame I:28    Avg QP: 5.38  size:150988
+[libx264 @ 0x1416099c0] frame P:267   Avg QP: 9.62  size: 49034
+[libx264 @ 0x1416099c0] frame B:517   Avg QP:13.94  size: 12586
+[libx264 @ 0x1416099c0] consecutive B-frames:  9.7% 14.5%  4.8% 70.9%
+[libx264 @ 0x1416099c0] mb I  I16..4: 56.9%  9.3% 33.9%
+[libx264 @ 0x1416099c0] mb P  I16..4: 10.0%  5.3%  7.7%  P16..4: 11.3%  7.2%  3.9%  0.0%  0.0%    skip:54.5%
+[libx264 @ 0x1416099c0] mb B  I16..4:  1.8%  1.1%  1.2%  B16..8: 10.4%  2.1%  0.6%  direct: 5.4%  skip:77.3%  L0:40.9% L1:38.5% BI:20.6%
+[libx264 @ 0x1416099c0] 8x8 transform intra:20.4% inter:36.4%
+[libx264 @ 0x1416099c0] coded y,uvDC,uvAC intra: 48.3% 44.4% 23.5% inter: 8.0% 10.9% 4.2%
+[libx264 @ 0x1416099c0] i16 v,h,dc,p: 66% 17%  7% 10%
+[libx264 @ 0x1416099c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 24% 21% 24%  4%  5%  6%  5%  6%  6%
+[libx264 @ 0x1416099c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 25% 20% 18%  5%  8%  7%  6%  6%  4%
+[libx264 @ 0x1416099c0] i8c dc,h,v,p: 58% 20% 16%  6%
+[libx264 @ 0x1416099c0] Weighted P-Frames: Y:23.6% UV:23.6%
+[libx264 @ 0x1416099c0] ref P L0: 79.8% 10.3%  7.2%  2.6%  0.0%
+[libx264 @ 0x1416099c0] ref B L0: 92.3%  6.2%  1.5%
+[libx264 @ 0x1416099c0] ref B L1: 96.6%  3.4%
+[libx264 @ 0x1416099c0] kb/s:5868.61

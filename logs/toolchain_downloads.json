@@ -1,0 +1,12 @@
+{
+  "ffmpeg": {
+    "download_url": "https://ffmpeg.martin-riedl.de/download/macos/arm64/1796396154_N-129481-gfd77d02270/ffmpeg.zip",
+    "sha256": "e8d059f4af59554ff390a8d3038841bb78cf1f5bd66b83e0cf899f55999e3b65",
+    "publisher_sha256_verified": true
+  },
+  "ffprobe": {
+    "download_url": "https://ffmpeg.martin-riedl.de/download/macos/arm64/1796396154_N-129481-gfd77d02270/ffprobe.zip",
+    "sha256": "dba5aa27f2004f5f1f0ce3c715dd23ea6ae7ae52c9f981ff60702bec7a662d1d",
+    "publisher_sha256_verified": true
+  }
+}
